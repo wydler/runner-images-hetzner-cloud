@@ -10,7 +10,7 @@
     {
       "NodeType": "ToolVersionNode",
       "ToolName": "Image Version:",
-      "Version": "20261128.0058.1"
+      "Version": "20261211.0059.1"
     },
     {
       "NodeType": "ToolVersionNode",
@@ -38,7 +38,7 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "Node.js",
-              "Version": "24.22.3"
+              "Version": "24.24.0"
             },
             {
               "NodeType": "ToolVersionNode",
@@ -59,7 +59,7 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "Npm",
-              "Version": "11.19.1"
+              "Version": "11.21.3"
             },
             {
               "NodeType": "ToolVersionNode",
@@ -74,7 +74,7 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "Pipx",
-              "Version": "1.19.2"
+              "Version": "1.20.0"
             }
           ]
         },
@@ -105,7 +105,7 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "Docker Client",
-              "Version": "29.10.1"
+              "Version": "29.10.2"
             },
             {
               "NodeType": "ToolVersionNode",
@@ -135,7 +135,7 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "OpenSSL",
-              "Version": "3.0.13-0ubuntu3.16"
+              "Version": "3.0.13-0ubuntu3.18"
             },
             {
               "NodeType": "ToolVersionNode",
@@ -156,7 +156,7 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "AWS CLI",
-              "Version": "2.42.5"
+              "Version": "2.43.7"
             },
             {
               "NodeType": "ToolVersionNode",
@@ -166,12 +166,12 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "AWS SAM CLI",
-              "Version": "1.174.1"
+              "Version": "1.175.0"
             },
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "Azure CLI",
-              "Version": "2.93.0"
+              "Version": "2.94.1"
             },
             {
               "NodeType": "ToolVersionNode",
@@ -181,12 +181,12 @@
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "GitHub CLI",
-              "Version": "2.106.0"
+              "Version": "2.107.0"
             },
             {
               "NodeType": "ToolVersionNode",
               "ToolName": "Google Cloud CLI",
-              "Version": "594.0.1"
+              "Version": "595.0.0"
             }
           ]
         },
@@ -213,10 +213,10 @@
               "bc|1.07.1-3ubuntu4",
               "binutils|2.42-4ubuntu2.11",
               "bzip2|1.0.8-5.1ubuntu0.1",
-              "ca-certificates|20260816ubuntu0.24.04.2",
+              "ca-certificates|20261130ubuntu0.24.04.1",
               "coreutils|9.4-3ubuntu6.3",
               "curl|8.5.0-2ubuntu10.16",
-              "dbus|1.14.10-4ubuntu4.1",
+              "dbus|1.14.10-4ubuntu4.2",
               "dnsutils|1:9.18.39-0ubuntu0.24.04.9",
               "dpkg|1.22.6ubuntu6.6",
               "dpkg-dev|1.22.6ubuntu6.6",
@@ -228,17 +228,17 @@
               "ftp|20230507-2build3",
               "g++|4:13.2.0-7ubuntu1",
               "gcc|4:13.2.0-7ubuntu1",
-              "gnupg2|2.4.4-2ubuntu17.6",
+              "gnupg2|2.4.4-2ubuntu17.7",
               "haveged|1.9.14-1ubuntu2",
               "iproute2|6.1.0-1ubuntu6.4",
               "iputils-ping|3:20240117-1ubuntu0.1",
-              "jq|1.7.1-3ubuntu0.24.04.2",
+              "jq|1.7.1-3ubuntu0.24.04.3",
               "libnss3-tools|2:3.98-1ubuntu0.3",
-              "libsqlite3-dev|3.45.1-1ubuntu2.11",
-              "libssl-dev|3.0.13-0ubuntu3.16",
+              "libsqlite3-dev|3.45.1-1ubuntu2.12",
+              "libssl-dev|3.0.13-0ubuntu3.18",
               "libtool|2.4.7-7build1",
               "libyaml-dev|0.2.5-1build1",
-              "locales|2.39-0ubuntu8.12",
+              "locales|2.39-0ubuntu8.13",
               "lz4|1.9.4-1build1.1",
               "lzma|9.22-2.2",
               "make|4.3-4.1build2",
@@ -255,14 +255,14 @@
               "pollinate|4.33-3.1ubuntu1.3",
               "python-is-python3|3.11.4-1",
               "rpm|4.18.2+dfsg-2.1build2",
-              "rsync|3.2.7-1ubuntu1.5",
+              "rsync|3.2.8-0ubuntu0.24.04.1",
               "shellcheck|0.9.0-1",
-              "sqlite3|3.45.1-1ubuntu2.11",
+              "sqlite3|3.45.1-1ubuntu2.12",
               "ssh|1:9.6p1-3ubuntu13.20",
               "sshpass|1.09-1",
               "sudo|1.9.15p5-3ubuntu5.24.04.4",
               "systemd-coredump|255.4-1ubuntu8.19",
-              "tar|1.35+dfsg-3ubuntu0.4",
+              "tar|1.35+dfsg-3ubuntu0.5",
               "telnet|0.17+2.5-3ubuntu4.2",
               "texinfo|7.1-3build2",
               "time|1.9-0.2build1",
@@ -274,7 +274,7 @@
               "wget|1.21.4-1ubuntu4.5",
               "xvfb|2:21.1.12-1ubuntu1.9",
               "xz-utils|5.6.1+really5.4.5-1ubuntu0.4",
-              "zip|3.0-13ubuntu0.2",
+              "zip|3.0-13ubuntu0.3",
               "zsync|0.6.2-5build1"
             ]
           }

@@ -1,6 +1,6 @@
 # Ubuntu-Slim
 - OS Version: 24.04.5 LTS
-- Image Version: 20261211.0059.1
+- Image Version: 20261211.0060.1
 - Systemd version: 255.4-1ubuntu8.19
 
 ## Installed Software
@@ -16,7 +16,7 @@
 - Npm 11.21.3
 - Pip 24.0
 - Pip3 24.0
-- Pipx 1.20.0
+- Pipx 1.21.0
 
 ### Tools
 - AzCopy 10.34.2 - available by `azcopy` and `azcopy10` aliases
@@ -24,6 +24,7 @@
 - Docker Compose 5.8.1
 - Docker-Buildx 0.39.1
 - Docker Client 29.10.2
+- Docker Server 29.10.2
 - Git 2.56.1
 - Git LFS 3.8.1
 - Git-ftp 1.6.0

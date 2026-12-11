@@ -1,4 +1,4 @@
-name: Manage - Sync fork (Branch main)
+name: Manage - Sync repository branches
 
 on:
   schedule:
@@ -11,8 +11,8 @@ permissions:
 
 
 jobs:
-  update_external_airflow_fork:
-    name: Sync branch main with origin
+  update_external_main_fork:
+    name: Sync actions/runner-images main to main
     runs-on: ubuntu-latest
 
     permissions:
@@ -20,19 +20,15 @@ jobs:
 
     steps:     
       - name: Generate app token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc  # v3.4.0
         id: generate-token
         with:
           client-id: ${{ secrets.GH_APP_SRP_ID }}
           private-key: ${{ secrets.GH_APP_SRP_PRIVATE_KEY }}
 
-      - name: Checkout Code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
 
       - name: Synchronize the given branch now
-        uses: TobKed/github-forks-sync-action@52429f0e1732f747a6d0654dd27867339237268f # v0.5.1
+        uses: TobKed/github-forks-sync-action@52429f0e1732f747a6d0654dd27867339237268f  # v0.5.1
         with:
           github_token: ${{ steps.generate-token.outputs.token }}
           upstream_repository: actions/runner-images

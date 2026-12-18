@@ -1,7 +1,7 @@
 # Ubuntu 22.04
 - OS Version: 22.04.5 LTS
 - Kernel Version: 5.15.0-208-generic
-- Image Version: 20261211.0117.2
+- Image Version: 20261218.0118.1
 - Systemd version: 249.11-0ubuntu3.23
 
 ## Installed Software
@@ -22,7 +22,7 @@
 - Perl 5.34.0
 - Python 3.10.12
 - Ruby 3.0.2p107
-- Swift 6.4.3
+- Swift 6.4.4
 
 ### Package Management
 - cpan 1.64
@@ -35,7 +35,7 @@
 - Pip3 22.0.2
 - Pipx 1.17.12
 - RubyGems 3.3.5
-- Vcpkg (build from commit dc0f219e39)
+- Vcpkg (build from commit 97085b00ef)
 - Yarn 1.22.22
 
 #### Environment variables
@@ -62,13 +62,13 @@ to accomplish this.
 ### Tools
 - Ansible 2.17.14
 - apt-fast 1.10.0
-- AzCopy 10.34.2 - available by `azcopy` and `azcopy10` aliases
-- Bazel 9.3.3
+- AzCopy 10.34.4 - available by `azcopy` and `azcopy10` aliases
+- Bazel 9.4.0
 - Bazelisk 1.28.1
-- Bicep 0.49.2
+- Bicep 0.50.24
 - Buildah 1.23.1
 - CMake 3.31.6
-- CodeQL Action Bundle 2.27.6
+- CodeQL Action Bundle 2.27.7
 - Docker Amazon ECR Credential Helper 0.13.0
 - Docker Compose 2.38.2
 - Docker-Buildx 0.39.1
@@ -82,7 +82,7 @@ to accomplish this.
 - Heroku 11.15.0
 - jq 1.6
 - Kind 0.33.0
-- Kubectl 1.37.4
+- Kubectl 1.38.0
 - Kustomize 5.8.3
 - Leiningen 2.13.1
 - MediaInfo 21.09
@@ -90,35 +90,35 @@ to accomplish this.
 - Minikube 1.39.0
 - n 12.0.0
 - Newman 6.2.3
-- nvm 0.41.0
+- nvm 0.42.0
 - OpenSSL 3.0.2-0ubuntu1.31
 - Packer 1.16.3
 - Parcel 2.16.4
 - Podman 3.4.4
-- Pulumi 3.280.0
+- Pulumi 3.281.0
 - R 4.6.2
 - Skopeo 1.4.1
 - Sphinx Open Source Search Server 2.2.11
 - SVN 1.14.1
 - Terraform 1.17.3
 - yamllint 1.38.0
-- yq 4.54.3
+- yq 4.55.1
 - zstd 1.6.0
 - Ninja 1.13.2
 
 ### CLI Tools
-- Alibaba Cloud CLI 3.6.3
-- AWS CLI 2.43.7
-- AWS CLI Session Manager Plugin 1.2.896.0
+- Alibaba Cloud CLI 3.6.8
+- AWS CLI 2.44.4
+- AWS CLI Session Manager Plugin 1.2.936.0
 - AWS SAM CLI 1.175.0
 - Azure CLI 2.94.1
 - Azure CLI (azure-devops) 1.0.12
-- GitHub CLI 2.107.0
-- Google Cloud CLI 595.0.0
-- ORAS CLI 1.4.0
-- Netlify CLI 27.28.0
-- OpenShift CLI 5.0.4
-- Vercel CLI 69.0.0
+- GitHub CLI 2.108.0
+- Google Cloud CLI 596.0.1
+- ORAS CLI 1.5.0
+- Netlify CLI 27.31.0
+- OpenShift CLI 5.0.6
+- Vercel CLI 69.5.1
 
 ### Java
 | Version             | Environment Variable |
@@ -147,7 +147,7 @@ Both Xdebug and PCOV extensions are installed, but only Xdebug is enabled.
 - Cargo 1.100.1
 - Rust 1.100.1
 - Rustdoc 1.100.1
-- Rustup 1.29.3
+- Rustup 1.29.4
 
 #### Packages
 - Bindgen 0.73.2
@@ -158,13 +158,13 @@ Both Xdebug and PCOV extensions are installed, but only Xdebug is enabled.
 - Rustfmt 1.11.0
 
 ### Browsers and Drivers
-- Google Chrome 159.0.8154.58
-- ChromeDriver 159.0.8154.59
+- Google Chrome 159.0.8154.112
+- ChromeDriver 159.0.8154.112
 - Chromium 159.0.8154.0
-- Microsoft Edge 159.0.4402.55
-- Microsoft Edge WebDriver 159.0.4402.55
+- Microsoft Edge 159.0.4402.72
+- Microsoft Edge WebDriver 159.0.4402.70
 - Selenium server 4.55.0
-- Mozilla Firefox 160.0.1
+- Mozilla Firefox 162.0.1
 - Geckodriver 0.37.1
 
 #### Environment variables
@@ -213,7 +213,7 @@ Use the following command as a part of your job to start the service: 'sudo syst
 #### Node.js
 - 22.24.0
 - 24.24.0
-- 26.15.0
+- 26.15.1
 
 #### Python
 - 3.11.18
@@ -252,17 +252,17 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | nginx   | 1.18.0  | /etc/nginx/nginx.conf     | inactive      | 80         |
 
 ### Android
-| Package Name               | Version                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Android Command Line Tools | 9.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| Android SDK Build-tools    | 37.0.0<br>36.0.0 36.1.0<br>35.0.0 35.0.1<br>34.0.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Android SDK Platform-Tools | 37.0.3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| Android SDK Platforms      | android-38.0-beta1 (rev 1)<br>android-37.2-ext25 (rev 1)<br>android-37.2-beta3 (rev 3)<br>android-37.2-beta2 (rev 2)<br>android-37.2-beta1 (rev 1)<br>android-37.2 (rev 2)<br>android-37.1 (rev 1)<br>android-37.0 (rev 2)<br>android-36.1 (rev 1)<br>android-36-ext19 (rev 1)<br>android-36-ext18 (rev 1)<br>android-36 (rev 2)<br>android-35-ext15 (rev 1)<br>android-35-ext14 (rev 1)<br>android-35 (rev 2)<br>android-34-ext8 (rev 1)<br>android-34-ext12 (rev 1)<br>android-34-ext11 (rev 1)<br>android-34-ext10 (rev 1)<br>android-34 (rev 3) |
-| Android Support Repository | 47.0.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| CMake                      | 3.18.1<br>3.22.1<br>3.31.5                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| Google Play services       | 49                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Google Repository          | 58                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| NDK                        | 27.3.13750724 (default)<br>29.0.14206865<br>30.0.16248370                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Package Name               | Version                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Android Command Line Tools | 9.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Android SDK Build-tools    | 37.0.0<br>36.0.0 36.1.0<br>35.0.0 35.0.1<br>34.0.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Android SDK Platform-Tools | 37.0.3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Android SDK Platforms      | android-38.0-beta2 (rev 2)<br>android-38.0-beta1 (rev 1)<br>android-37.2-ext25 (rev 1)<br>android-37.2-beta3 (rev 3)<br>android-37.2-beta2 (rev 2)<br>android-37.2-beta1 (rev 1)<br>android-37.2 (rev 2)<br>android-37.1 (rev 1)<br>android-37.0 (rev 2)<br>android-36.1 (rev 1)<br>android-36-ext19 (rev 1)<br>android-36-ext18 (rev 1)<br>android-36 (rev 2)<br>android-35-ext15 (rev 1)<br>android-35-ext14 (rev 1)<br>android-35 (rev 2)<br>android-34-ext8 (rev 1)<br>android-34-ext12 (rev 1)<br>android-34-ext11 (rev 1)<br>android-34-ext10 (rev 1)<br>android-34 (rev 3) |
+| Android Support Repository | 47.0.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| CMake                      | 3.18.1<br>3.22.1<br>3.31.5                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Google Play services       | 49                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Google Repository          | 58                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| NDK                        | 27.3.13750724 (default)<br>29.0.14206865<br>30.0.16248370                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 #### Environment variables
 | Name                    | Value                                        |
@@ -286,11 +286,11 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | brotli                 | 1.0.9-2ubuntu0.1                    |
 | bzip2                  | 1.0.8-5ubuntu0.1                    |
 | coreutils              | 8.32-4.1ubuntu1.4                   |
-| curl                   | 7.81.0-1ubuntu1.30                  |
+| curl                   | 7.81.0-1ubuntu1.32                  |
 | dbus                   | 1.12.20-2ubuntu4.3                  |
 | dnsutils               | 1:9.18.39-0ubuntu0.22.04.8          |
-| dpkg                   | 1.21.1ubuntu2.6                     |
-| dpkg-dev               | 1.21.1ubuntu2.6                     |
+| dpkg                   | 1.21.1ubuntu2.7                     |
+| dpkg-dev               | 1.21.1ubuntu2.7                     |
 | fakeroot               | 1.28-1ubuntu1                       |
 | file                   | 1:5.41-3ubuntu0.1                   |
 | findutils              | 4.8.0-1ubuntu3                      |
@@ -309,7 +309,7 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | libc++-dev             | 1:14.0-55\~exp2                     |
 | libc++abi-dev          | 1:14.0-55\~exp2                     |
 | libc6-dev              | 2.35-0ubuntu3.19                    |
-| libcurl4               | 7.81.0-1ubuntu1.30                  |
+| libcurl4               | 7.81.0-1ubuntu1.32                  |
 | libgbm-dev             | 23.2.1-1ubuntu3.1\~22.04.4          |
 | libgconf-2-4           | 3.2.6-7ubuntu2                      |
 | libgsl-dev             | 2.7.1+dfsg-3                        |
@@ -346,14 +346,14 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | pollinate              | 4.33-3ubuntu2.3                     |
 | python-is-python3      | 3.9.2-2                             |
 | rpm                    | 4.17.0+dfsg1-4build1                |
-| rsync                  | 3.2.8-0ubuntu0.22.04.1              |
+| rsync                  | 3.2.8-0ubuntu0.22.04.2              |
 | shellcheck             | 0.8.0-2                             |
 | sphinxsearch           | 2.2.11-8                            |
 | sqlite3                | 3.37.2-2ubuntu0.10                  |
 | ssh                    | 1:8.9p1-3ubuntu0.18                 |
 | sshpass                | 1.09-1                              |
 | subversion             | 1.14.1-3ubuntu0.22.04.1             |
-| sudo                   | 1.9.9-1ubuntu2.7                    |
+| sudo                   | 1.9.9-1ubuntu2.8                    |
 | swig                   | 4.0.2-1ubuntu1                      |
 | systemd-coredump       | 249.11-0ubuntu3.23                  |
 | tar                    | 1.34+dfsg-1ubuntu0.1.22.04.7        |
@@ -364,7 +364,7 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | tzdata                 | 2026f-0ubuntu0.22.04.1              |
 | unzip                  | 6.0-26ubuntu3.2                     |
 | upx                    | 3.96-3                              |
-| wget                   | 1.21.2-2ubuntu1.5                   |
+| wget                   | 1.21.2-2ubuntu1.6                   |
 | xorriso                | 1.5.4-2                             |
 | xvfb                   | 2:21.1.4-2ubuntu1.7\~22.04.16       |
 | xz-utils               | 5.2.5-2ubuntu1.2                    |

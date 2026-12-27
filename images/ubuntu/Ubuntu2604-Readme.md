@@ -1,7 +1,7 @@
 # Ubuntu 26.04
 - OS Version: 26.04.1 LTS
 - Kernel Version: 7.0.0-48-generic
-- Image Version: 20261218.0060.1
+- Image Version: 20261227.0064.1
 - Systemd version: 259.9-0ubuntu0.1
 
 ## Installed Software
@@ -14,6 +14,7 @@
 - Dash 0.5.12-12ubuntu3
 - GNU C++: 13.4.0, 14.3.0, 15.2.0
 - GNU Fortran: 13.4.0, 14.3.0, 15.2.0
+- Julia 1.13.5
 - Kotlin 2.5.0
 - Node.js 24.24.0
 - Perl 5.40.1
@@ -24,13 +25,13 @@
 ### Package Management
 - cpan 1.64
 - Helm 4.3.3
-- Homebrew 7.0.21
+- Homebrew 7.0.22
 - Npm 11.21.3
 - Pip 25.1.1
 - Pip3 25.1.1
 - Pipx 1.17.10
 - RubyGems 3.6.7
-- Vcpkg (build from commit 97085b00ef)
+- Vcpkg (build from commit d7d5eee261)
 - Yarn 1.22.22
 
 #### Environment variables
@@ -50,7 +51,7 @@ to accomplish this.
 ### Project Management
 - Ant 1.10.15
 - Gradle 9.9.4
-- Maven 3.9.15
+- Maven 3.9.16
 
 ### Tools
 - Ansible 2.22.1
@@ -86,13 +87,13 @@ to accomplish this.
 - Ninja 1.13.2
 
 ### CLI Tools
-- AWS CLI 2.44.4
+- AWS CLI 2.44.8
 - AWS CLI Session Manager Plugin 1.2.936.0
-- AWS SAM CLI 1.175.0
+- AWS SAM CLI 1.176.0
 - Azure CLI 2.94.1
 - Azure CLI (azure-devops) 1.0.12
 - GitHub CLI 2.108.0
-- Google Cloud CLI 596.0.1
+- Google Cloud CLI 596.0.2
 
 ### Java
 | Version            | Environment Variable |
@@ -117,22 +118,22 @@ Both Xdebug and PCOV extensions are installed, but only Xdebug is enabled.
 - Stack 3.11.1
 
 ### Rust Tools
-- Cargo 1.100.1
-- Rust 1.100.1
-- Rustdoc 1.100.1
+- Cargo 1.101.0
+- Rust 1.101.0
+- Rustdoc 1.101.0
 - Rustup 1.29.4
 
 #### Packages
-- Rustfmt 1.11.0
+- Rustfmt 1.12.0
 
 ### Browsers and Drivers
 - Google Chrome 159.0.8154.112
 - ChromeDriver 159.0.8154.112
 - Chromium 159.0.8154.0
 - Microsoft Edge 159.0.4402.72
-- Microsoft Edge WebDriver 159.0.4402.70
+- Microsoft Edge WebDriver 159.0.4402.72
 - Selenium server 4.55.0
-- Mozilla Firefox 162.0.1
+- Mozilla Firefox 162.0.3
 - Geckodriver 0.37.1
 
 #### Environment variables
@@ -144,7 +145,7 @@ Both Xdebug and PCOV extensions are installed, but only Xdebug is enabled.
 | SELENIUM_JAR_PATH | /usr/share/java/selenium-server.jar   |
 
 ### .NET Tools
-- .NET Core SDK: 8.0.134, 8.0.206, 8.0.319, 8.0.428, 9.0.124, 9.0.205, 9.0.321, 10.0.116, 10.0.204, 10.0.303, 10.0.405, 11.0.101
+- .NET Core SDK: 8.0.134, 8.0.206, 8.0.319, 8.0.428, 10.0.116, 10.0.204, 10.0.303, 10.0.405, 11.0.101
 - nbgv 3.10.94+dea9a6c17c
 
 ### Databases
@@ -274,7 +275,7 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | libssl-dev             | 3.5.5-1ubuntu3.8              |
 | libtool                | 2.5.4-9                       |
 | libyaml-dev            | 0.2.5-2build3                 |
-| locales                | 2.43-2ubuntu2.8               |
+| locales                | 2.43-2ubuntu2.9               |
 | lz4                    | 1.10.0-8                      |
 | m4                     | 1.4.21-1                      |
 | make                   | 4.4.1-3                       |

@@ -1,7 +1,7 @@
 # Ubuntu 22.04
 - OS Version: 22.04.5 LTS
 - Kernel Version: 5.15.0-208-generic
-- Image Version: 20261218.0022.1
+- Image Version: 20261227.0024.1
 - Systemd version: 249.11-0ubuntu3.23
 
 ## Installed Software
@@ -26,7 +26,7 @@
 ### Package Management
 - cpan 1.64
 - Helm 3.22.2
-- Homebrew 7.0.21
+- Homebrew 7.0.22
 - Npm 10.9.9
 - NuGet 6.6.1.2
 - Pip 22.0.2
@@ -54,7 +54,7 @@ to accomplish this.
 - Ant 1.10.12
 - Gradle 9.9.4
 - Lerna 10.1.3
-- Maven 3.9.12
+- Maven 3.9.16
 
 ### Tools
 - Ansible 2.17.14
@@ -88,7 +88,7 @@ to accomplish this.
 - Packer 1.16.3
 - Parcel 2.16.4
 - Podman 3.4.4
-- Pulumi 3.281.0
+- Pulumi 3.283.0
 - Skopeo 1.4.1
 - Sphinx Open Source Search Server 2.2.11
 - SVN 1.14.1
@@ -99,16 +99,16 @@ to accomplish this.
 - Ninja 1.13.2
 
 ### CLI Tools
-- AWS CLI 2.44.4
+- AWS CLI 2.44.8
 - AWS CLI Session Manager Plugin 1.2.936.0
-- AWS SAM CLI 1.175.0
+- AWS SAM CLI 1.176.0
 - Azure CLI 2.94.1
 - Azure CLI (azure-devops) 1.0.12
 - GitHub CLI 2.108.0
-- Google Cloud CLI 596.0.1
-- Netlify CLI 27.31.0
+- Google Cloud CLI 596.0.2
+- Netlify CLI 27.33.0
 - OpenShift CLI 5.0.6
-- Vercel CLI 69.5.1
+- Vercel CLI 69.10.0
 
 ### Java
 | Version             | Environment Variable |
@@ -128,22 +128,22 @@ Both Xdebug and PCOV extensions are installed, but only Xdebug is enabled.
 ```
 
 ### Rust Tools
-- Cargo 1.100.1
-- Rust 1.100.1
-- Rustdoc 1.100.1
+- Cargo 1.101.0
+- Rust 1.101.0
+- Rustdoc 1.101.0
 - Rustup 1.29.4
 
 #### Packages
 - Bindgen 0.73.2
 - Cargo audit 0.23.0
-- Cargo clippy 0.1.100
+- Cargo clippy 0.1.101
 - Cargo outdated 0.20.0
 - Cbindgen 0.29.4
-- Rustfmt 1.11.0
+- Rustfmt 1.12.0
 
 ### Browsers and Drivers
 - Selenium server 4.55.0
-- Mozilla Firefox 162.0.1
+- Mozilla Firefox 162.0.3
 - Geckodriver 0.37.1
 
 #### Environment variables
@@ -155,7 +155,7 @@ Both Xdebug and PCOV extensions are installed, but only Xdebug is enabled.
 | SELENIUM_JAR_PATH | /usr/share/java/selenium-server.jar |
 
 ### .NET Tools
-- .NET Core SDK: 8.0.134, 8.0.206, 8.0.319, 8.0.428, 9.0.124, 9.0.205, 9.0.321, 10.0.116, 10.0.204, 10.0.303, 10.0.405, 11.0.101
+- .NET Core SDK: 8.0.134, 8.0.206, 8.0.319, 8.0.428, 10.0.116, 10.0.204, 10.0.303, 10.0.405, 11.0.101
 - nbgv 3.10.94+dea9a6c17c
 
 ### Databases
@@ -252,7 +252,7 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | jq                     | 1.6-2.1ubuntu3.4                    |
 | libc++-dev             | 1:14.0-55\~exp2                     |
 | libc++abi-dev          | 1:14.0-55\~exp2                     |
-| libc6-dev              | 2.35-0ubuntu3.19                    |
+| libc6-dev              | 2.35-0ubuntu3.20                    |
 | libcurl4               | 7.81.0-1ubuntu1.32                  |
 | libgbm-dev             | 23.2.1-1ubuntu3.1\~22.04.4          |
 | libgconf-2-4           | 3.2.6-7ubuntu2                      |
@@ -271,7 +271,7 @@ Use the following command as a part of your job to start the service: 'sudo syst
 | libxkbfile-dev         | 1:1.1.0-1build3                     |
 | libxss1                | 1:1.2.3-1build2                     |
 | libyaml-dev            | 0.2.2-1build2                       |
-| locales                | 2.35-0ubuntu3.19                    |
+| locales                | 2.35-0ubuntu3.20                    |
 | lz4                    | 1.9.3-2build2                       |
 | m4                     | 1.4.18-5ubuntu2                     |
 | make                   | 4.3-4.1build1                       |

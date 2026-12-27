@@ -57,3 +57,14 @@ variable "managed_image_name" {
   default   = "${env("HCLOUD_OBJECT_NAME")}"
   
 }
+
+// Cloud provider selection
+variable "cloud_provider" {
+  type    = string
+  default = "hetzner"
+
+  validation {
+    condition     = contains(["hetzner", "docker"], var.cloud_provider)
+    error_message = "Cloud provider must be 'hetzner' or 'docker' (Ubuntu 26.04 x64)."
+  }
+}
